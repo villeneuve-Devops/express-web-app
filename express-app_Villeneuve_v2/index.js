@@ -7,5 +7,5 @@ app.use(express.static('public'));
 
 const PORT = 3000;
 app.listen(PORT, () => {
-  console.log(`Emmanuel Services app running at http://localhost:${PORT}`);
+  console.log(`VILLENEUVE Services app running at http://localhost:${PORT}`);
 });

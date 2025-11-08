@@ -7,7 +7,7 @@
     "start": "node index.js"
   },
   "keywords": ["nodejs", "express", "web-app", "api", "T2S"],
-  "author": "Dr. Emmanuel N.",
+  "author": "Dr. VILLENEUVE.",
   "license": "T2S",
   "type": "commonjs",
   "dependencies": {
